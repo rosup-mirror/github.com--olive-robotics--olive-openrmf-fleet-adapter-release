@@ -1,0 +1,8 @@
+ros-humble-olive-openrmf-fleet-adapter (0.0.1-1jammy) jammy; urgency=high
+
+  * Initial commit
+  * Contributors: Samuel Hafner
+
+ -- Samuel Hafner <samuel@olive-robotics.com>  Tue, 01 Sep 2026 22:00:00 -0000
+
+
