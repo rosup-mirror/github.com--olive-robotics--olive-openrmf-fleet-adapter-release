@@ -1,0 +1,17 @@
+ros-jazzy-olive-openrmf-fleet-adapter (0.0.2-1bookworm) bookworm; urgency=high
+
+  * Merge pull request #1 <https://github.com/olive-robotics/olive-openrfm-fleet-adapter/issues/1> from olive-robotics/humble
+    Humble
+  * Contributors: Farmergurke
+
+ -- Samuel Hafner <samuel@olive-robotics.com>  Tue, 01 Sep 2026 22:00:00 -0000
+
+ros-jazzy-olive-openrmf-fleet-adapter (0.0.1-1bookworm) bookworm; urgency=high
+
+  * Add changelog for Humble release
+  * Initial commit
+  * Contributors: Samuel Hafner
+
+ -- Samuel Hafner <samuel@olive-robotics.com>  Tue, 01 Sep 2026 22:00:00 -0000
+
+
